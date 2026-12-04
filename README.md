@@ -1,1 +1,1 @@
-README 수정 2
+README 수정했습니다.
