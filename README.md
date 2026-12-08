@@ -1,1 +1,1 @@
-README 수정 다시 진행
+KANT Physical AI 수업 관련 모음
